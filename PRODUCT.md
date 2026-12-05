@@ -11,7 +11,7 @@ Independent motion design that helps a brand or product attract attention and co
 ## Evidence
 User confirmed on 2026-10-20: 3+ years experience; 50+ clients. Project count, performance metrics, named clients and testimonials are unconfirmed and must not be invented.
 ## Content and function
-Keep the seven existing films, including the MARKO hero film and 3D Animation. Retain iGaming offering and private samples enquiry. Preserve video playback with sound, accessible controls and mobile use. Previously removed Shop App, Dating app and Product Visual Story must stay removed.
+Keep the existing films, including the MARKO hero film and 3D Animation. Retain iGaming offering and private samples enquiry. Preserve video playback with sound, accessible controls and mobile use. Previously removed Shop App, Dating app and Product Visual Story must stay removed.
 ## Context and constraints
 Existing static HTML/CSS/JavaScript site, GitHub Pages, markoportfolio.online. English public copy is the incumbent convention. Contact channels: Telegram marcooffc, selegey03@gmail.com and existing Upwork profile. User requests complete redesign and new palette. No prices or turnaround promises confirmed.
 ## Principles
