@@ -39,7 +39,7 @@
   vec2 grainUV=gl_FragCoord.xy-normalize(delta+vec2(.0001))*push*32.;
   float grain=hash(floor(grainUV));
   float clearing=1.-.94*exp(-pow(dist/(radius*.58),2.)*2.)*strength;
-  color+=(grain-.5)*.105*clearing;
+  color+=(grain-.5)*.025*clearing;
   gl_FragColor=vec4(max(color,vec3(0.)),1.);
  }`;
  function shader(type,source){const s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){gl.deleteShader(s);return null;}return s;}
