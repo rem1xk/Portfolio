@@ -9,3 +9,6 @@ Four large green/violet shapes drift independently beneath a 75px blur (65px mob
 Desktop page width is 88%, max 1560px. Work grid is four columns, two below 700px. The custom player provides playback, seeking, mute, volume and fullscreen. Contact prepares an email draft. Proof remains 3+ years and 50+ clients. No new commercial claims.
 
 Validation: user approved the local demo and final animation speed. Desktop/mobile rendering and playback checked during demo development; local media references, IDs and JavaScript syntax checked before publication. This is not a claim that the historical Impeccable machine gates passed.
+
+## Interactive background — 2026-12-06
+The existing green/violet atmosphere now uses a single WebGL pass capped at 30fps and DPR 1.5. Four diffuse fields move independently and gently deform. A smoothed fine-pointer position refracts the color field into a shallow convex lens; grain is displaced radially and becomes sparse at its centre. Text and videos are not distorted. Rendering stops in hidden tabs and becomes static with reduced motion. Touch has ambient motion without a cursor effect. WebGL failure retains the CSS/canvas background, with faster 12–15 second CSS alternate motion. No chrome or hard lens border is introduced.
