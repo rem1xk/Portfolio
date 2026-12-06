@@ -31,6 +31,20 @@
   vec3 color=vec3(.045,.043,.058);
   color+=vec3(.29,.38,.002)*(field(warped,g1,vec2(.52,.58),0.)+field(warped,g2,vec2(.45,.53),2.));
   color+=vec3(.20,.035,.33)*(field(warped,v1,vec2(.54,.58),1.)+field(warped,v2,vec2(.49,.52),4.));
+  // Soft interference contours echo the supplied violet/mint reference.
+  // They follow the moving color fields rather than adding separate objects.
+  vec2 sheenUV=warped+vec2(sin(warped.y*9.+t*.23),cos(warped.x*8.-t*.19))*.018;
+  float surface=field(sheenUV,v1,vec2(.54,.58),1.)+field(sheenUV,v2,vec2(.49,.52),4.)
+              +.60*field(sheenUV,g1,vec2(.52,.58),0.)+.60*field(sheenUV,g2,vec2(.45,.53),2.);
+  float violetBand=exp(-pow((surface-.30)/.065,2.));
+  float mintBand=exp(-pow((surface-.38)/.038,2.));
+  float innerBand=exp(-pow((surface-.54)/.07,2.));
+  float trough=exp(-pow((surface-.45)/.055,2.));
+  float sheen=.65+.35*sin(warped.x*5.+warped.y*4.+t*.16);
+  color+=vec3(.105,.026,.16)*violetBand*sheen;
+  color+=vec3(.024,.085,.062)*mintBand*sheen;
+  color+=vec3(.036,.016,.055)*innerBand;
+  color-=vec3(.028,.023,.032)*trough;
   // A restrained highlight/shade pair makes the refracted field read as convex.
   color+=vec3(.035,.025,.045)*lens*strength;
   color-=vec3(.016)*lens*strength*dot(normalize(delta+vec2(.0001)),normalize(vec2(1.,-1.)));

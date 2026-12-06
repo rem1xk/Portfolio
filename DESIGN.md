@@ -15,3 +15,6 @@ The existing green/violet atmosphere now uses a single WebGL pass capped at 30fp
 
 ## Elastic particle reference — 2026-12-06
 User supplied https://sync.so/login and requested the right-hand particle interaction. Inspected its regular dot field and radial pointer repulsion visually. Added particles.js: 9px grid, 1.05px dot radius, 115px interaction radius, 46px maximum radial displacement, damped per-particle springs. Original green/violet field remains beneath; fine random grain is reduced to .025 amplitude. No reference logo or page layout is copied. The particle canvas stops rendering when its springs settle, pauses in hidden tabs, and stays static for reduced-motion or touch-only interaction. Checked visible displacement, recovery after moving the cursor and absence of console errors locally.
+
+## Subtle iridescent contours — 2026-12-06
+User supplied a violet/green noisy ring reference and asked for a small amount of that material in the existing colors. Soft violet contour bands, a narrow muted mint highlight and a shallow dark trough now follow the same animated field. The particle grid, cursor springs, movement speed and content remain unchanged. No extra chrome objects. Local GPU initialization and error-free browser rendering checked.
